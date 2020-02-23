@@ -4,12 +4,12 @@
 ## 環境構築
 #### Trello
 - タスクの進捗管理をガントチャートで行えるようにchromeの拡張機能を追加してください。
-- 参考記事：[タスク管理ツール「Trello」をもっと使い倒す！ガントチャートも作れる応用編を紹介](https://seleck.cc/621)
-- 拡張機能へのリンク：https://elegantt.com/
+  - 参考記事：[タスク管理ツール「Trello」をもっと使い倒す！~](https://seleck.cc/621)
+  - 拡張機能へのリンク：https://elegantt.com/
 
 #### Zoom
 - オンラインMTG時に利用するので、各自セットアップをお願いします。
-- https://zoom.us/jp-jp/meetings.html
+  - リンク：https://zoom.us/jp-jp/meetings.html
 
 ## 確認事項
 - [C班ルール](https://github.com/sabawasabi/freemarket_sample_63c/wiki/C%E7%8F%AD%E3%83%AB%E3%83%BC%E3%83%AB)

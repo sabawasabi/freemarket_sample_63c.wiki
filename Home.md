@@ -1,5 +1,5 @@
 ## はじめに
-- プロジェクトメンバーは最初に以下を確認・環境構築してください。
+- 本プロジェクトのメンバーは最初に以下を確認・環境構築してください。
 
 ## 環境構築
 ### Trello
@@ -11,6 +11,6 @@
 オンラインMTG時に利用するので、各自セットアップをお願いします。
 - https://zoom.us/jp-jp/meetings.html
 
-## 本プロジェクトにおける確認事項
+## 確認事項
 スプリントレビュー後のKPTで変更などあれば随時修正してください。
-- [プロジェクトルール](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)
+- [C班ルール](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)

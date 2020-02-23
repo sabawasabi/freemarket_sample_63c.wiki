@@ -12,7 +12,7 @@
 - https://zoom.us/jp-jp/meetings.html
 
 ## 確認事項
-[C班ルール](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)
+- [C班ルール](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB)
 <br>※スプリントレビュー後のKPTで変更などあれば随時修正してください。
 
 ## スプリントレビュー

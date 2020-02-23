@@ -2,14 +2,13 @@
 - メンバーは最初に以下を確認・環境構築してください。
 
 ## 環境構築
-### 使用するツール
-- Trello
+### Trello
 タスクの進捗管理をガントチャートで行えるようにchromeの拡張機能を追加してください。（詳細はリンクへ）
-  - 参考記事：[タスク管理ツール「Trello」をもっと使い倒す！ガントチャートも作れる応用編を紹介](https://seleck.cc/621)
-  - 拡張機能へのリンク：https://elegantt.com/
+- 参考記事：[タスク管理ツール「Trello」をもっと使い倒す！ガントチャートも作れる応用編を紹介](https://seleck.cc/621)
+- 拡張機能へのリンク：https://elegantt.com/
 
-- Zoom
+### Zoom
 オンラインMTG時に利用するので、各自セットアップをお願いします。
-  - https://zoom.us/jp-jp/meetings.html
+- https://zoom.us/jp-jp/meetings.html
 
 ## 本プロジェクトにおけるC班のルール

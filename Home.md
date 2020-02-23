@@ -17,4 +17,4 @@
 - [Trelloの運用フロー](https://github.com/sabawasabi/freemarket_sample_63c/wiki/Trello%E3%81%AE%E9%81%8B%E7%94%A8%E3%83%95%E3%83%AD%E3%83%BC)
 
 #### スプリントレビュー
-- [第1回](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E7%AC%AC1%E5%9B%9E%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC)
+- [第1回](https://github.com/sabawasabi/freemarket_sample_63c/wiki/%E7%AC%AC1%E5%9B%9E-%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC)
